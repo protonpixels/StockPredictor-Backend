@@ -1,0 +1,17 @@
+{
+  "horizon": 20,
+  "regimes_trained": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "best_regime": 3,
+  "best_regime_roc_auc": 0.6591543132213775,
+  "regime_labels": {
+    "0": "Low Vol / Low Trend",
+    "1": "Low Vol / High Trend",
+    "2": "High Vol / Low Trend",
+    "3": "High Vol / High Trend"
+  }
+}

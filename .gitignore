@@ -1,0 +1,9 @@
+.venv
+.idea
+._pycache_
+.stocks
+./stocks
+/stocks
+.backtest_reports
+./backtest_reports
+/backtest_reports

@@ -1,0 +1,71 @@
+{
+  "horizon_trading_days": 5,
+  "split_date": "2014-02-20",
+  "train_rows": 44414,
+  "test_rows": 22759,
+  "train_positive_rate": 0.5521232043950106,
+  "test_positive_rate": 0.5727404543257613,
+  "test": {
+    "accuracy": 0.5410606792917088,
+    "precision": 0.5758019199250761,
+    "recall": 0.7546605293440737,
+    "f1_score": 0.6532089378797437,
+    "roc_auc": 0.517769458930699,
+    "log_loss": 0.6914673447608948,
+    "brier_score": 0.24906690418720245,
+    "confusion_matrix": [
+      [
+        2477,
+        7247
+      ],
+      [
+        3198,
+        9837
+      ]
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.5727404543257613,
+    "precision": 0.5727404543257613,
+    "recall": 1.0,
+    "f1_score": 0.7283343577135832,
+    "roc_auc": 0.5,
+    "log_loss": 20.643658417643216,
+    "brier_score": 0.5727404543257613,
+    "confusion_matrix": [
+      [
+        0,
+        9724
+      ],
+      [
+        0,
+        13035
+      ]
+    ]
+  },
+  "cv": {
+    "mean_auc": 0.5776565368883023,
+    "std_auc": 0.013597286607335822,
+    "mean_accuracy": 0.5691855054189559,
+    "std_accuracy": 0.012686240090691199,
+    "mean_f1": 0.6517242300936986,
+    "std_f1": 0.040722741572939654
+  },
+  "model_params": {
+    "n_estimators": 300,
+    "max_depth": 3,
+    "learning_rate": 0.03,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 5,
+    "reg_alpha": 0.1,
+    "reg_lambda": 2.0,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "tree_method": "hist",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "feature_count": 46,
+  "timestamp": "2026-08-22T22:55:56.591552"
+}
